@@ -25,5 +25,9 @@
       "url": "https://app.structure.ml/mcp"
     }
   },
-  "privacyPolicyUrl": "https://app.structure.ml/privacy"
+  "privacyPolicyUrl": "https://app.structure.ml/privacy",
+  "displayName": "Structure",
+  "termsOfServiceUrl": "https://app.structure.ml/terms",
+  "documentationUrl": "https://app.structure.ml/agents.md",
+  "supportUrl": "https://github.com/lukehollis/structure-mcp/issues"
 }
