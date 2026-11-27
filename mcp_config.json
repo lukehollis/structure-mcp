@@ -1,7 +1,6 @@
 {
   "mcpServers": {
     "structure": {
-      "type": "http",
       "url": "https://app.structure.ml/mcp"
     }
   }

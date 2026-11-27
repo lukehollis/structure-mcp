@@ -1,0 +1,18 @@
+{
+  "name": "structure",
+  "displayName": "Structure",
+  "version": "1.0.2",
+  "description": "Catastrophe simulation and model validation for reinsurers, brokers and Lloyd's syndicates: query physically solved alternative histories of floods, wildfires and earthquakes (losses, AAL, OEP, return periods, sensitivity tables), cascading effects, exposure standardization and SAR damage evaluation.",
+  "logo": "assets/icon.png",
+  "author": {
+    "name": "Luke Hollis",
+    "url": "https://app.structure.ml/agents.md"
+  },
+  "homepage": "https://app.structure.ml/agents.md",
+  "repository": "https://github.com/lukehollis/structure-mcp",
+  "suggestedPrompts": [
+    "List Structure's catastrophe catalogs and check which ones are fit for pricing",
+    "Show the ten worst alternative histories of the Eaton fire with gross losses and return periods",
+    "Evaluate the Eaton 2025 twin run against Sentinel-1 and Capella SAR observations"
+  ]
+}
