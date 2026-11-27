@@ -24,5 +24,6 @@
       "type": "http",
       "url": "https://app.structure.ml/mcp"
     }
-  }
+  },
+  "privacyPolicyUrl": "https://app.structure.ml/privacy"
 }
