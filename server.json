@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ml.structure/structure",
+  "title": "Structure: Catastrophe Simulation and Model Validation for Reinsurers",
+  "description": "Validate cat models on alternative histories, cascading effects and international exposure data.",
+  "version": "1.0.2",
+  "websiteUrl": "https://app.structure.ml/agents.md",
+  "repository": {
+    "url": "https://github.com/lukehollis/structure-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.structure.ml/icon.svg",
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/lukehollis/structure-mcp/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.structure.ml/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "tags": [
+        "reinsurance",
+        "insurance",
+        "catastrophe-modeling",
+        "cat-model-validation",
+        "natural-catastrophe",
+        "secondary-perils",
+        "alternative-histories",
+        "cascading-risk",
+        "exposure-data",
+        "data-standardization",
+        "flood",
+        "wildfire",
+        "earthquake",
+        "exceedance-probability",
+        "oep",
+        "aal",
+        "return-period",
+        "sar",
+        "climate-risk",
+        "scenario-analysis"
+      ]
+    }
+  }
+}

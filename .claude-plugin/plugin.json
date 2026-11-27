@@ -1,0 +1,22 @@
+{
+  "name": "structure",
+  "version": "1.0.2",
+  "description": "Validate catastrophe models for reinsurers on alternative histories of real floods, wildfires and earthquakes, cascading effects and exposure data",
+  "author": {
+    "name": "Luke Hollis",
+    "url": "https://app.structure.ml/agents.md"
+  },
+  "homepage": "https://app.structure.ml/agents.md",
+  "repository": "https://github.com/lukehollis/structure-mcp",
+  "license": "MIT",
+  "keywords": [
+    "reinsurance",
+    "catastrophe-modeling",
+    "wildfire",
+    "flood",
+    "earthquake",
+    "oep",
+    "aal",
+    "sar"
+  ]
+}

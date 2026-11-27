@@ -1,0 +1,10 @@
+{
+  "name": "structure",
+  "version": "1.0.2",
+  "description": "Validate catastrophe models on alternative histories, cascading effects and international exposure data",
+  "mcpServers": {
+    "structure": {
+      "httpUrl": "https://app.structure.ml/mcp"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "structure-mcp",
+  "owner": {
+    "name": "Luke Hollis",
+    "url": "https://app.structure.ml/agents.md"
+  },
+  "metadata": {
+    "description": "Structure MCP connector for catastrophe simulation and model validation"
+  },
+  "plugins": [
+    {
+      "name": "structure",
+      "source": "./",
+      "description": "Validate catastrophe models for reinsurers on alternative histories of real floods, wildfires and earthquakes",
+      "version": "1.0.2",
+      "category": "data-analytics",
+      "homepage": "https://app.structure.ml/agents.md"
+    }
+  ]
+}
