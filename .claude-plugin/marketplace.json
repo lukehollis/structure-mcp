@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "structure",
+      "name": "structure-reinsurance",
       "source": "./",
       "description": "Validate catastrophe models for reinsurers on alternative histories of real floods, wildfires and earthquakes",
       "version": "1.0.2",

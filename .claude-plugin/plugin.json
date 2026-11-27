@@ -1,5 +1,5 @@
 {
-  "name": "structure",
+  "name": "structure-reinsurance",
   "version": "1.0.2",
   "description": "Validate catastrophe models for reinsurers on alternative histories of real floods, wildfires and earthquakes, cascading effects and exposure data",
   "author": {
@@ -26,7 +26,7 @@
     }
   },
   "privacyPolicyUrl": "https://app.structure.ml/privacy",
-  "displayName": "Structure",
+  "displayName": "Structure Catastrophe Simulator",
   "termsOfServiceUrl": "https://app.structure.ml/terms",
   "documentationUrl": "https://app.structure.ml/agents.md",
   "supportUrl": "https://github.com/lukehollis/structure-mcp/issues"
